@@ -2,7 +2,7 @@
 Search Malik21112 on gethub for inspo on what to add, he got a 4/5. Will help for deeper concepts. 
 Photos added are from there and give good representation. Feel free to add whatever using this skelly, should get us 2 points for formatting alone. DO NOT DELETE ANY #/TOUCH THE READ ME LEADING TO THE WIKI(please). Feel free to move whatever around if flow is better. Good luck adding the details shouldn't be to hard since you understand the code better than me. Lastly I am turning in the url for project report @ 11 Dec 16:10. You should also when all info is added. <^(delete)
 ## Project Overview
-test
+
 ## Background
 ### Display Processing (Change to make applicable for us)
   (Any background info you find relevant) IE. 
@@ -14,6 +14,11 @@ test
 ### Alberto's Rendering
 Test 
 ### Visual Results (If applicable)
+
+1. Failure Screen
+
+![IMG_8215](https://github.com/user-attachments/assets/639f4c11-bbed-47ae-b50b-c57424e389b7)
+
 
 ### Memory  (if applicable)
 test
@@ -46,13 +51,8 @@ Obstacle 1. Mapping inputs to movements
 ![IMG_8213](https://github.com/user-attachments/assets/99f9c7c3-35f2-4f66-a458-f21d559edcbe)
 
 
-Obstacle 2. 
 
-
-![IMG_8216](https://github.com/user-attachments/assets/5ec8d6da-7782-4833-9f13-e4d4d8dad523)
-
-
-Obstacle 3. Attempting to create solid state 
+Obstacle 2. Attempting to create platform state 
 
 
 ![IMG_8216](https://github.com/user-attachments/assets/6afe9de7-0278-41e5-9f06-9a6facc7ae6b)
