@@ -7,22 +7,22 @@ test
   1. Converted to a **(.mif) Memory Initialized File format.**
   2. Transferred to the FPGA's memory during programming.
   3. 
-## How Rush Game Works (Eliot change if wanted)
-## Alberto's Rendering
+### How Rush Game Works (Eliot change if wanted)
+### Alberto's Rendering
 Test 
-## Visual Results 
+### Visual Results 
 
-## Memory  (if we have?)
+### Memory  (if we have?)
 test
-## Key Files
+### Key Files
 
-## Key Features
+### Key Features
 clock div "Making objects move smoothly'
 
-## VGA Control Files
+### VGA Control Files
 test 
 
-## Generation Process
+### Generation Process
 "Overview on how messages are made. IE This happens causing that to happen like Next states"
 
 ## Conclusion 
