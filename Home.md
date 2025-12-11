@@ -15,9 +15,9 @@ Test
 
 ### Memory  (if we have?)
 test
-### Key Files
+## Key Files
 
-### Key Features
+## Key Features
 clock div "Making objects move smoothly'
 
 ### VGA Control Files
@@ -27,6 +27,10 @@ test
 "Overview on how messages are made. IE This happens causing that to happen like Next states"
 
 ## Detailed Implantation
+*Game process?
+
+# Project Stages of Development
+
  
 ## Conclusion 
 ### **Future Improvements** 
