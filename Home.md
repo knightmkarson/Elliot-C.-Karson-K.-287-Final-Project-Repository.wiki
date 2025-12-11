@@ -1,4 +1,5 @@
-# Rush Game On Cyclone V FPGA (Eliot change anything keep formatting though shi was hard)
+# Rush Game On Cyclone V FPGA (Eliot change anything keep formatting though shi was hard.)
+## Search Malik21112 on gethub for inspo on what to add, he got a 4/5. Will help for deeper concepts 
 ## Project Overview
 test
 ## Background
@@ -25,6 +26,8 @@ test
 ### Generation Process
 "Overview on how messages are made. IE This happens causing that to happen like Next states"
 
+## Detailed Implantation
+ 
 ## Conclusion 
 ### **Future Improvements** 
 
