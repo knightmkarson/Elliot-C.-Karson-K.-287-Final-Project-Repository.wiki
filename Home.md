@@ -19,6 +19,7 @@ Test
 
 ![IMG_8215](https://github.com/user-attachments/assets/639f4c11-bbed-47ae-b50b-c57424e389b7)
 
+* Screen shown when Alberto is unable to complete objectives.
 
 ### Memory  (if applicable)
 test
