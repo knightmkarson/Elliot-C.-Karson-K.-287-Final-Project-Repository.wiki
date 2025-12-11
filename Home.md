@@ -7,7 +7,7 @@ test
   1. Converted to a **(.mif) Memory Initialized File format.**
   2. Transferred to the FPGA's memory during programming.
   3. 
-### How Rush Game Works (Eliot change if wanted)
+## How Rush Game Works (Eliot change if wanted)
 ### Alberto's Rendering
 Test 
 ### Visual Results 
