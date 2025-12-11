@@ -1,5 +1,5 @@
-# Rush Game On Cyclone V FPGA
-## Problem Description 
+# Rush Game On Cyclone V FPGA (Eliot change anything keep formatting though shi was hard)
+## Project Overview
 test
 ## Background
 ### Display Processing
@@ -17,10 +17,11 @@ test
 ## Key Files
 
 ## Key Features
-
 clock div "Making objects move smoothly'
+
 ## VGA Control Files
 test 
+
 ## Generation Process
 "Overview on how messages are made. IE This happens causing that to happen like Next states"
 
