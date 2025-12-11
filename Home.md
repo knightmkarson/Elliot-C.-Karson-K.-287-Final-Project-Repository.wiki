@@ -30,7 +30,4 @@ test
 
 # Citations and References 
 
-The system works with a 160x120 resolution image that is:
 
-Converted to a Memory Initialization File (.mif) format.
-Loaded into the FPGA's memory during programming. Scaled up for 640x480 VGA display output, requiring precise timing for horizontal and vertical sync signals using a 50MHz pixel clock. 
