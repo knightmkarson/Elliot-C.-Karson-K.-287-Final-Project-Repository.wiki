@@ -4,7 +4,8 @@
 test
 ## Background
 ### Display Processing
-   The system works with a 160x120 resolution image that is
+  (Any background info you find relevant) IE. 
+     The system works with a 160x120 resolution image that is
   1. Converted to a **(.mif) Memory Initialized File format.**
   2. Transferred to the FPGA's memory during programming.
   3. 
