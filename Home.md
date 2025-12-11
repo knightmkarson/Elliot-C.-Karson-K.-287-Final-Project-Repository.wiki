@@ -1,5 +1,6 @@
-# Rush Game On Cyclone V FPGA (Eliot change anything keep formatting though shi was hard.)
-Search Malik21112 on gethub for inspo on what to add, he got a 4/5. Will help for deeper concepts (delete)
+# Rush Game On Cyclone V FPGA (Eliot change anything keep formatting though was diff.)
+Search Malik21112 on gethub for inspo on what to add, he got a 4/5. Will help for deeper concepts. 
+Photos added are from there and give good representation. Feel free to add whatever using this skelly <^(delete)
 ## Project Overview
 test
 ## Background
@@ -12,9 +13,9 @@ test
 ## How Rush Game Works (Eliot change if wanted)
 ### Alberto's Rendering
 Test 
-### Visual Results 
+### Visual Results (If applicable)
 
-### Memory  (if we have?)
+### Memory  (if applicable)
 test
 ## Key Files
 
@@ -28,7 +29,10 @@ test
 "Overview on how messages are made. IE This happens causing that to happen like Next states"
 
 ## Detailed Implantation
-*Game process?
+*Game process? 
+
+<img width="210" height="331" alt="Screenshot 2025-12-11 at 15 45 47" src="https://github.com/user-attachments/assets/6fe2e80e-9792-4810-9eca-fa8ed31c8081" />
+
 
 # Project Stages of Development
 Photos from the link or photos button above. Remember description
