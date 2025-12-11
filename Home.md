@@ -39,7 +39,8 @@ Photos
 ## Conclusion 
 ### **Future Improvements** 
 
-#Files Referenced (If applicable)
+# Files Referenced (If applicable)
+
 <img width="241" height="364" alt="Screenshot 2025-12-11 at 14 46 02" src="https://github.com/user-attachments/assets/3a2c3bff-99b7-4369-b8e9-281b3ebe4f08" />
 
 # Citations and References 
