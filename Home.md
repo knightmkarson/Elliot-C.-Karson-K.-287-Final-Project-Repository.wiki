@@ -1,6 +1,6 @@
 # Rush Game On Cyclone V FPGA
 Search Malik21112 on gethub for inspo on what to add, he got a 4/5. Will help for deeper concepts. 
-Photos added are from there and give good representation. Feel free to add whatever using this skelly, should get us 2 points for formatting alone. DO NOT DELETE ANY #/TOUCH THE READ ME LEADING TO THE WIKI(please). Feel free to move whatever around if flow is better. Good luck adding the details shouldn't be to hard since you understand the code better than me. Lastly I am turning in the url for project report @ 11 Dec 16:10. You should also when all info is added. <^(delete)
+Photos added are from there and give good representation. Feel free to add whatever using this skelly, DO NOT DELETE ANY #/TOUCH THE READ ME LEADING TO THE WIKI(please). Feel free to move whatever around if flow is better. Good luck adding the details shouldn't be to hard since you understand the code better than me. Lastly I am turning in the url for project report @ 11 Dec 16:10. You should also when all info is added. <^(delete)
 ## Project Overview (eliot)
 ## Background (Eliot)
 ### Display Processing (Change to make applicable for us)
@@ -80,8 +80,8 @@ Obstacle 2. Attempting to create platform state
 
 ## Conclusion 
 ### **Future Improvements** 
-
-# Files Referenced (If applicable)
+In future fine tuning the creation of smoother movement and harder levels would be a stepping stone. With these being refined, the next step would be adding pixel art for Roberto & opposition. Leading to 
+# Files Referenced 
 
 <img width="241" height="364" alt="Screenshot 2025-12-11 at 14 46 02" src="https://github.com/user-attachments/assets/3a2c3bff-99b7-4369-b8e9-281b3ebe4f08" />
 
