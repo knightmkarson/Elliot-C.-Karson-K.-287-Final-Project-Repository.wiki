@@ -1,19 +1,18 @@
 # Rush Game On Cyclone V FPGA (Eliot change anything keep formatting though was diff.)
 Search Malik21112 on gethub for inspo on what to add, he got a 4/5. Will help for deeper concepts. 
 Photos added are from there and give good representation. Feel free to add whatever using this skelly, should get us 2 points for formatting alone. DO NOT DELETE ANY #/TOUCH THE READ ME LEADING TO THE WIKI(please). Feel free to move whatever around if flow is better. Good luck adding the details shouldn't be to hard since you understand the code better than me. Lastly I am turning in the url for project report @ 11 Dec 16:10. You should also when all info is added. <^(delete)
-## Project Overview
-
-## Background
+## Project Overview (eliot)
+## Background (Eliot)
 ### Display Processing (Change to make applicable for us)
   (Any background info you find relevant) IE. 
      The system works with a 160x120 resolution image that is
   1. Converted to a **(.mif) Memory Initialized File format.**
   2. Transferred to the FPGA's memory during programming.
   3. 
-## How Rush Game Works (Eliot change if wanted)
+## How Rush Game Works (Eliot)
 ### Alberto's Rendering
 Test 
-### Visual Results (If applicable)
+### Visual Results 
 
 1. Failure Screen
 
@@ -21,20 +20,22 @@ Test
 
 * Screen shown when Alberto is unable to complete objectives.
 
-### Memory  (if applicable)
-test
-## Key Files
+### Memory (Eliot)
 
-## Key Features
+## Key Files (Eliot)
+
+## Key Features 
 clock div "Making objects move smoothly'
 
-### VGA Control Files
+* Failure Screen
+
+### VGA Control Files (eliot)
 test 
 
-### Generation Process
+### Generation Process (Eliot)
 "Overview on how messages are made. IE This happens causing that to happen like Next states"
 
-## Detailed Implantation
+## Detailed Implantation (Eliot)
 *Game process? 
 
 <img width="210" height="331" alt="Screenshot 2025-12-11 at 15 45 47" src="https://github.com/user-attachments/assets/6fe2e80e-9792-4810-9eca-fa8ed31c8081" />
@@ -59,7 +60,7 @@ Obstacle 2. Attempting to create platform state
 ![IMG_8216](https://github.com/user-attachments/assets/6afe9de7-0278-41e5-9f06-9a6facc7ae6b)
 
 
-## Solutions 
+## Solutions (eliot)
 
 ## Conclusion 
 ### **Future Improvements** 
@@ -68,7 +69,7 @@ Obstacle 2. Attempting to create platform state
 
 <img width="241" height="364" alt="Screenshot 2025-12-11 at 14 46 02" src="https://github.com/user-attachments/assets/3a2c3bff-99b7-4369-b8e9-281b3ebe4f08" />
 
-# Citations and References 
+# Citations and References (Eliot)
 
 
 
