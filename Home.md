@@ -1,4 +1,4 @@
-# Rush Game On Cyclone V FPGA (Eliot change anything keep formatting though was diff.)
+# Rush Game On Cyclone V FPGA
 Search Malik21112 on gethub for inspo on what to add, he got a 4/5. Will help for deeper concepts. 
 Photos added are from there and give good representation. Feel free to add whatever using this skelly, should get us 2 points for formatting alone. DO NOT DELETE ANY #/TOUCH THE READ ME LEADING TO THE WIKI(please). Feel free to move whatever around if flow is better. Good luck adding the details shouldn't be to hard since you understand the code better than me. Lastly I am turning in the url for project report @ 11 Dec 16:10. You should also when all info is added. <^(delete)
 ## Project Overview (eliot)
@@ -10,24 +10,40 @@ Photos added are from there and give good representation. Feel free to add whate
   2. Transferred to the FPGA's memory during programming.
   3. 
 ## How Rush Game Works (Eliot)
-### Alberto's Rendering
+### Alberto's Rendering 
 Test 
 ### Visual Results 
 
-1. Failure Screen
+1. Intro Screen
+
+![IMG_6960](https://github.com/user-attachments/assets/1f7df493-f966-4759-b8f4-75b40299931e)
+
+* Completed and states "Rushhour"
+
+2. Intro Level 
+ 
+![IMG_8227](https://github.com/user-attachments/assets/08edaa27-906a-44bb-bd31-a3be4ba9fd13)
+
+* Platforms Alberto must traverse 
+
+3. Completion Screen
+
+![IMG_6961](https://github.com/user-attachments/assets/e9de317c-a3de-4490-a329-e41231465793)
+
+* Appears when Alberto successfully traverses.
+
+4. Failure Screen
 
 ![IMG_8215](https://github.com/user-attachments/assets/639f4c11-bbed-47ae-b50b-c57424e389b7)
 
-* Screen shown when Alberto is unable to complete objectives.
+* Screen shown when Alberto is unable to traverse.
 
 ### Memory (Eliot)
 
 ## Key Files (Eliot)
 
-## Key Features 
-clock div "Making objects move smoothly'
+## Key Features (Eliot)
 
-* Failure Screen
 
 ### VGA Control Files (eliot)
 test 
