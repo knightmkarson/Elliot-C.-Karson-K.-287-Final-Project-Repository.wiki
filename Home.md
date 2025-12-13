@@ -103,13 +103,14 @@ background.v
 ### VGA Control Files 
 https://github.com/knightmkarson/Elliot-C.-Karson-K.-287-Final-Project-Repository/blob/main/vga.v
 
+Purpose: Controls VGA timing signals
+Responsibilities:
+Manages display synchronization
+Generates horizontal and vertical sync signals
+Outputs pixel coordinates
 
-
-### Generation Process (Eliot)
-"Overview on how messages are made. IE This happens causing that to happen like Next states"
-
-## Detailed Implantation (Eliot)
-*Game process? 
+## Detailed Implantation 
+ 
 
 <img width="210" height="331" alt="Screenshot 2025-12-11 at 15 45 47" src="https://github.com/user-attachments/assets/6fe2e80e-9792-4810-9eca-fa8ed31c8081" />
 
