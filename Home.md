@@ -109,41 +109,61 @@ Manages display synchronization
 Generates horizontal and vertical sync signals
 Outputs pixel coordinates
 
-## Detailed Implantation 
- 
-
-<img width="210" height="331" alt="Screenshot 2025-12-11 at 15 45 47" src="https://github.com/user-attachments/assets/6fe2e80e-9792-4810-9eca-fa8ed31c8081" />
-
-
 # Project Stages of Development
-Throughout the creation of the project many vital stages occurred 
 
-Photos from the link or photos button above. Remember description
+The Project had a few stages of development. There was the first brainstorming and coming up with ideas where we had little idea of what we actually had to do and could do, and can be seen as wishful thinking of what we wanted to do. 
+After that a few more brainstorming sessions were done with both Dr. Jamieson and our TA, Caroline Van Neste, which helped us figure out what was and wasn't possible. 
+We had then settled on a Temple Run type of game where the background would scroll and have a lfsr (a linear feedback shift register, a pseudo-random generator) generate obstacles at intervals. It would have included a point system based on the time spent running etc...
+However after starting to write the Verilog and testing everything we wrote, we realized that implementing our ideas was going to be much harder than expected and require knowledge that we did not possess and that would need more time than we had to put to use. For that reason, we switched to a platformer as it required less complex items and could be worked on thanks to already possessed skills and knowledge. 
 
 ## Challenges of Implementing 
-Obstacle 1. Mapping inputs to movements 
+### Obstacle 1. VGA driver and communication with other modules 
+* **Problem**: The first 2 VGA drivers used would not sync and therefore would not perform the task they should've.
+* **Solution**: Dr. Jamieson had given us VGA resources, and we finally used one of those. A few modifications were needed but nothing too major.
 
-
-![IMG_8213](https://github.com/user-attachments/assets/99f9c7c3-35f2-4f66-a458-f21d559edcbe)
-
-
-
-Obstacle 2. Attempting to create platform state 
+### Obstacle 2. Creating text and screens 
 
 
 ![IMG_8216](https://github.com/user-attachments/assets/6afe9de7-0278-41e5-9f06-9a6facc7ae6b)
 
 
-## Solutions (eliot)
+* **Problem**: Creating backgrounds with details and text within the screens often seemed like it required some sort of memory usage, which wasn't compatible with the VGA driver we had.
+* **Solution**: Hardcode less detailed versions of the backgrounds, and then hardcode the text as white square and rectangles, bypassing the use for memory. 
+
+### Obstacle 3. Movement within the game
+
+
+![IMG_8213](https://github.com/user-attachments/assets/99f9c7c3-35f2-4f66-a458-f21d559edcbe)
+
+
+* **Problem**: Could not get the character to move from its original position, or at least would not be shown that it moved.
+* **Solution**: None was figured out.
 
 ## Conclusion 
+This project needed more time and more resources poured into had we wanted it to be fully functional. On top of this, our lack in knowledge did not permit us to go forward with the intended game idea and designs we had. This project is a good representation of how long things take to develop and how planning should be done (or in this case should not be done). It was fun to develop but causes us a little sadness that it isn't complete.
+
 ### **Future Improvements** 
-In future fine tuning the creation of smoother movement and harder levels would be a stepping stone. With these being refined, the next step would be adding pixel art for Roberto & opposition. Leading to 
-# Files Referenced 
+In the future, having working movement would make this project already better. Going from there we could create and test collision modules and  fine tune them for our needs. This would lead to having a winning requirement and thus make it a complete game. Going from this complete game, the creation of  harder levels would be a stepping stone, and extra movement could be added even if possibly unnecessary. With these , the next step would be adding pixel art for Roberto & adding in opposition for him. So many improvement could be made but if the movement and collisions work and that we have a winning condition, we believe that would be great improvement.
 
-<img width="241" height="364" alt="Screenshot 2025-12-11 at 14 46 02" src="https://github.com/user-attachments/assets/3a2c3bff-99b7-4369-b8e9-281b3ebe4f08" />
 
-# Citations and References (Eliot)
+# Citations and References 
+Danish Malik and his Github for this format.
+https://github.com/malik21112/Gaussian-Blur/wiki
+
+Grant Watkins and his Github for an example of a project and some modules (Not the same versions as ours)
+https://github.com/thabthtt/car_game/blob/main/vga_driver.v
+
+Dr. Jamieson and his VGA module
+vga.v
+
+Brandt Homan
+In Person talk and help with code
+
+Micah Jasinski
+In Person talk and help with code
+
+Caroline Van Neste
+In Person talk and help with code
 
 
 
