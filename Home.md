@@ -1,17 +1,47 @@
 # Rush Game On Cyclone V FPGA
-Search Malik21112 on gethub for inspo on what to add, he got a 4/5. Will help for deeper concepts. 
-Photos added are from there and give good representation. Feel free to add whatever using this skelly, DO NOT DELETE ANY #/TOUCH THE READ ME LEADING TO THE WIKI(please). Feel free to move whatever around if flow is better. Good luck adding the details shouldn't be to hard since you understand the code better than me. Lastly I am turning in the url for project report @ 11 Dec 16:10. You should also when all info is added. <^(delete)
-## Project Overview (eliot)
-## Background (Eliot)
-### Display Processing (Change to make applicable for us)
-  (Any background info you find relevant) IE. 
-     The system works with a 160x120 resolution image that is
-  1. Converted to a **(.mif) Memory Initialized File format.**
-  2. Transferred to the FPGA's memory during programming.
-  3. 
-## How Rush Game Works (Eliot)
+This project implements a "Mario Bros" type platformer, that we named "RUSHHOUR", on a Cyclone V SoC FPGA programmed in Verilog.
+
+The point of the game is to get the character safely from start till finish by jumping from platform to platform and not falling to the ground which is lava.
+ 
+The implementation creates a background module which gives colors to pixels, a character module that generates coordinates for a red square and should have implemented its movement from left to right and inversely as well as jump, as well as platforms and whether the character is on the platform or not, that are then displayed on a VGA display with a resolution of 640x480.  
+
+## Project Overview
+This project was started quite late when looking at the time given and thus little progress was made, and a lot of modules are missing or aren't working properly. I would say that this project is a good direction to follow and see where a project such as this can go, but should mostly be taken as an example to have more hindsight and be better organized when it comes to the time constraints. 
+This lack of time created a pretty poor excuse of a game as it basically can be resumed to being an implementation that only shows four different backgrounds. 
+
+## Background
+The background is entirely hard coded within the background module. it takes in coordinates (pixels) and whether they are within the visible screen and is then coded to assign to them a color depending on the state or their position. 
+
+For example, text is shown in three of the screens, and this text is hard coded within the background as white pixels within certain coordinates which creates squares and rectangles that resemble letters. 
+
+This module also takes in an input of whether the pixels are in the character or not when in the GAME_ON state, and then draws the little red square representing our character. 
+
+Now as movement was not achieved, we do not know whether this module would work with a moving object, but we can only wish it does to help others. If it doesn't, it is another shortcoming of ours.
+
+### Display Processing 
+The Display processing is all done through a VGA module given to us by Dr. Jamieson, which outputs the x and y coordinates (or the pixels where we are currently) as well as a VGA clock which is a slowed down clock to help the VGA run smoother. 
+
+It also outputs whether the pixel we are on is in the visible area or not. This is because while our active window is 640x480, there are hidden pixels that help synchronize the VGA and stabilize it. However, these pixels are only here for the smooth rendering and operating of the VGA and thus should not be shown to the user. To finish, while we see a 640x480 pixel screen, the real size of it is 800x525.
+
+## How Rush Game Works 
+The game is implemented in the "top" module. There we instantiate all the other modules and have a FSM that changes the states based on Keys pressed, as well as cheats implemented to skip the requirements and just be able to see the different screens. 
+
+Within top, technically all instantiations are done simultaneously but they were written in this order.  the first instantiation is the VGA as it drives a lot of variables for other modules to work. Then the background is instantiated to have the backgrounds as references for when looking at "alberto", our character module. Then "alberto" was instantiated, and a "frame_tick" module was created to try and solve the movement issue after seeing it within the code of a fellow student. 
+If you continue reading the module you can see a lot of comments which was previous code that was decided to be kept in case of but usually failed or was replaced with a new method/module. 
+
+The game should work in this way: 
+within the alberto module is movement lines, which should be moving the character coordinates, which are basically the character. this should then be visually represented in the background module, that uses the VGA to drive all of that. 
+
+A collision module would've then been implemented to test the collisions with the platforms and make sure they were solid objects, as well as a collision with the lava that meant the game was over. Finally, the collision module would've also been used to detect when alberto reaches the winning area.
+
 ### Alberto's Rendering 
-Test 
+Alberto's rendering is mostly within the alberto module, as we define the character coordinates and where in the character is. It was in this module that we first decided of the dimensions of Alberto. 
+
+These coordinates and in character signal are then used by the background to actually render it as red within those coordinates.
+
+To resume: 
+The alberto module creates coordinates for the character, then uses these coordinates to define where in the character is. Then in the background module, in the character is colored red to render it. 
+
 ### Visual Results 
 
 1. Intro Screen
