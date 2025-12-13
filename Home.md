@@ -34,13 +34,22 @@ within the alberto module is movement lines, which should be moving the characte
 
 A collision module would've then been implemented to test the collisions with the platforms and make sure they were solid objects, as well as a collision with the lava that meant the game was over. Finally, the collision module would've also been used to detect when alberto reaches the winning area.
 
+If you want to test out this project by yourself, here are the instructions to access the different screens and work the program.
+Run it on the board. 
+Switch SW[1] to high, and the Game menu should appear.
+Press KEY[3] to go to the level screen.
+
+Switch SW[3] to high to go to lose screen.
+Switch SW[4] to high to go to win screen.
+For either screen, switch it back to low and press KEY[3] again and it should send you back to either the level screen or the menu.
+
 ### Alberto's Rendering 
 Alberto's rendering is mostly within the alberto module, as we define the character coordinates and where in the character is. It was in this module that we first decided of the dimensions of Alberto. 
 
 These coordinates and in character signal are then used by the background to actually render it as red within those coordinates.
 
 To resume: 
-The alberto module creates coordinates for the character, then uses these coordinates to define where in the character is. Then in the background module, in the character is colored red to render it. 
+The alberto module creates coordinates for the character, then uses these coordinates to define where "in the character" is. Then in the background module, "in the character" is colored red to render it. 
 
 ### Visual Results 
 
@@ -48,35 +57,53 @@ The alberto module creates coordinates for the character, then uses these coordi
 
 ![IMG_6960](https://github.com/user-attachments/assets/1f7df493-f966-4759-b8f4-75b40299931e)
 
-* Completed and states "Rushhour"
+* While this picture only shows "RUSHH" completed, it was then finished to the full "RUSHHOUR" on a blue background. This is sadly the only evidence found for this screen.
 
 2. Intro Level 
  
 ![IMG_8227](https://github.com/user-attachments/assets/08edaa27-906a-44bb-bd31-a3be4ba9fd13)
 
-* Platforms Alberto must traverse 
+* Platforms Alberto must traverse, Alberto being this little red square. The lava is represented at the bottom of the screen. No winning gate is shown as it was never created as movement was never figured out. 
 
 3. Completion Screen
 
 ![IMG_6961](https://github.com/user-attachments/assets/e9de317c-a3de-4490-a329-e41231465793)
 
-* Appears when Alberto successfully traverses.
+* Appears when Alberto successfully traverses. It was then modified a little by adding more space between the two words.
+
+3. Completion Screen Failure
+![IMG_6950](https://github.com/user-attachments/assets/98d81987-2c52-4503-9e8b-296d5b2f9e14)
+
+* This screen was modified when tweaking the background values and working on some text and the coding of alberto, to see if he would show up in all the screens or just the one where he was supposed to.
 
 4. Failure Screen
 
 ![IMG_8215](https://github.com/user-attachments/assets/639f4c11-bbed-47ae-b50b-c57424e389b7)
 
-* Screen shown when Alberto is unable to traverse.
+* Screen shown when Alberto is unable to traverse. It is manually activated through the board, as the movement was never implemented, thus making it impossible to touch the lava and "DIE".
 
-### Memory (Eliot)
+### Memory 
 
-## Key Files (Eliot)
+As we didn't fully understand memory and how to implement it, none was used in this project. However, after snooping around other projects, had we had more time (started earlier) the use of memory would've helped tremendously in the text department and would've made sprites importation possible.  
 
-## Key Features (Eliot)
+## Key Files
+The Key files of the project are given in their .v format. The rest of the developed files are in the useless file, but are only called useless because they weren't used.
+They are:
+top.v
+alberto.v
+vga.v
+background.v
+(frame_tick.v is instantiated but wasn't helpful. It was also the last module created and therefore the one who had the least time to be used and implemented so its use is still a maybe)
+
+## Key Features
+
+* Multiple backgrounds/screens
+* THE RED SQUARE (I'm really not sure we have that many key features)
+
+### VGA Control Files 
+https://github.com/knightmkarson/Elliot-C.-Karson-K.-287-Final-Project-Repository/blob/main/vga.v
 
 
-### VGA Control Files (eliot)
-test 
 
 ### Generation Process (Eliot)
 "Overview on how messages are made. IE This happens causing that to happen like Next states"
